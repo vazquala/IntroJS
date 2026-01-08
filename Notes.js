@@ -32,9 +32,9 @@ console.log("------------------------------------------------------------");
 // 3) Create a variable called messageKind with: "Be kind."
 // 4) Re-print the same 6 lines using ONLY the variables (no re-typing the text)
 
-let messageWelcome = "TODO";
-let messageRules = "TODO";
-let messageKind = "TODO";
+let messageWelcome = "Welcome!";
+let messageRules = "Here are the rules...";
+let messageKind = "Be kind.";
 
 console.log(messageWelcome);
 console.log(messageRules);
